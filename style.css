@@ -1,0 +1,127 @@
+body{
+font-family: 'Work Sans',sans-serif;
+}
+main{
+    margin: 20px 50px;
+}
+.btn{
+    height: 48px;
+    width: 200px;
+    background-color: #b2c5e5;
+    color: #121416;
+    border-radius: 12px;
+    font-weight:700;
+    font-size: 16px;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 16px;
+    gap: 20px;
+}
+.logo svg{
+    height: 30px;
+    width: 30px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.navbar{
+    border-bottom: 1px solid #f1f2f4;
+    height: 60px;
+    background: #FFFFFF;
+    justify-content: space-between;
+}
+.navbar-content{
+    margin-right: 50px;
+}
+.navbar-content a{
+  text-decoration: none;
+  color: black;
+  display: flex;
+}
+
+.navbar-content ul{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+justify-content: center;
+gap: 50px;
+width: 100%;
+list-style: none;
+align-items: center;
+}
+
+
+.Hero{
+display: flex;
+justify-content: center;
+}
+
+.image{
+position: relative;
+min-height: 480px;
+width: 700px;
+}
+.image img{
+    object-fit: fill;
+    width: 700px;
+    border-radius: 10px;
+}
+
+.hero-txt{
+    position: absolute;
+    top:30%;
+    text-align: center;
+    color: white;
+    gap: 80px;
+}
+.About-me{
+    padding: 16px;
+}
+.Services{
+    padding: 16px;
+}
+.cardes{
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.cardes img{
+    height: 200px;
+    width: 200px;
+    border-radius: 16px;
+}
+
+footer{
+border-top: 1px solid;
+color: #6a7281; 
+}
+.footer-content{
+display: flex;
+justify-content: center;
+flex-direction: column;
+}
+.footer-content ul{
+display: flex;
+flex-direction: row;
+justify-content: center;
+gap: 200px;
+}
+.footer-content li{
+list-style: none;
+
+}
+.footer-content a{
+    color: #6a7281;
+    text-decoration: none;
+}
+.footer-txt{
+text-align: center;
+}
